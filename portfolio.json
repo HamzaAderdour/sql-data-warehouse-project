@@ -1,0 +1,12 @@
+{
+  "title_en": "AeroVelo Cycling Medallion Data Warehouse",
+  "title_fr": "Entrepôt de Données Medallion AeroVelo Cycling",
+  "category": "internship",
+  "domain": "Data Engineering & BI",
+  "metrics": [
+    "Bronze-Silver-Gold",
+    "ERP + CRM Integration",
+    "FastAPI + React"
+  ],
+  "featured_order": 1
+}

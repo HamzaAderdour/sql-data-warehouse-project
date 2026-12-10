@@ -8,5 +8,22 @@
     "ERP + CRM Integration",
     "FastAPI + React"
   ],
-  "featured_order": 1
+  "featured_order": 1,
+  "display_title": "AeroVelo Cycling Medallion Data Warehouse",
+  "organization": "Nour SARL",
+  "location_en": "Meknes",
+  "location_fr": "Meknès",
+  "role_en": "Data Engineer Intern",
+  "role_fr": "Stagiaire Data Engineer",
+  "period_en": "Apr 2026 – Jun 2026",
+  "period_fr": "Avr. 2026 – Juin 2026",
+  "start_date": "2026-04",
+  "summary_en": "I integrated ERP and CRM data into a medallion data warehouse and built a BI dashboard.",
+  "summary_fr": "J’ai intégré les données ERP et CRM dans un entrepôt medallion et conçu un tableau de bord BI.",
+  "stack": [
+    "PostgreSQL",
+    "SQL",
+    "FastAPI",
+    "React"
+  ]
 }

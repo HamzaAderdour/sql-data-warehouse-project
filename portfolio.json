@@ -25,5 +25,6 @@
     "SQL",
     "FastAPI",
     "React"
-  ]
+  ],
+  "cover_image": "assets/cover.png"
 }
